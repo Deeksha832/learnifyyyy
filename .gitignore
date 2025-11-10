@@ -1,3 +1,4 @@
+
 node_modules
-How_To_Run_Project.pdf
-.env".env" 
+client/.env
+server/.env
